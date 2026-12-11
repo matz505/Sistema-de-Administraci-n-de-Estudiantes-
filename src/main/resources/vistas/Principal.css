@@ -1,0 +1,126 @@
+* {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+}
+.root {
+    -fx-background-color: #f3f5f9;
+}
+.barra-superior {
+    -fx-background-color: #243b63;
+}
+.titulo {
+    -fx-text-fill: #ffffff;
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+}
+.subtitulo {
+    -fx-text-fill: #dce5f3;
+    -fx-font-size: 12px;
+}
+.menu-lateral {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e0e5ed;
+    -fx-border-width: 0 1 0 0;
+}
+.menu-titulo {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #7b8798;
+    -fx-padding: 0 0 8 8;
+}
+.boton-menu {
+    -fx-background-color: transparent;
+    -fx-text-fill: #344054;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 11 12 11 12;
+    -fx-background-radius: 7;
+    -fx-font-weight: normal;
+}
+.boton-menu:hover {
+    -fx-background-color: #eaf0f8;
+    -fx-text-fill: #243b63;
+}
+.texto-pie-menu {
+    -fx-font-size: 11px;
+    -fx-text-fill: #98a2b3;
+    -fx-padding: 8;
+}
+.contenedor-principal {
+    -fx-background-color: #f3f5f9;
+}
+.titulo-seccion {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #243b63;
+}
+.texto-secundario {
+    -fx-font-size: 13px;
+    -fx-text-fill: #667085;
+}
+.tarjeta, .panel {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-border-color: #e0e5ed;
+    -fx-border-radius: 10;
+    -fx-padding: 16;
+}
+.etiqueta-tarjeta {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #667085;
+}
+.numero-tarjeta {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #243b63;
+}
+.subtitulo-panel {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #243b63;
+}
+.label {
+    -fx-text-fill: #344054;
+}
+.text-field, .combo-box {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #d0d7e2;
+    -fx-background-color: white;
+    -fx-padding: 8;
+}
+.button {
+    -fx-cursor: hand;
+    -fx-background-radius: 6;
+    -fx-padding: 9 14 9 14;
+    -fx-font-weight: bold;
+}
+.boton-principal {
+    -fx-background-color: #315b9b;
+    -fx-text-fill: white;
+}
+.boton-principal:hover {
+    -fx-background-color: #264a80;
+}
+.boton-secundario {
+    -fx-background-color: #e8edf5;
+    -fx-text-fill: #243b63;
+}
+.boton-secundario:hover {
+    -fx-background-color: #d8e1ef;
+}
+.table-view, .list-view {
+    -fx-background-radius: 7;
+    -fx-border-color: #e0e5ed;
+    -fx-border-radius: 7;
+}
+.table-view .column-header-background {
+    -fx-background-color: #e9eef6;
+}
+.table-view .column-header .label {
+    -fx-text-fill: #243b63;
+    -fx-font-weight: bold;
+}
+.mensaje {
+    -fx-text-fill: #667085;
+    -fx-font-size: 12px;
+}

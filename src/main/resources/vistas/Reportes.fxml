@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/23.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.mycompany.sistema_administracion_etudiantes.vistas.ReportesController"
+      stylesheets="@Principal.css" spacing="13">
+    <padding><Insets top="4" right="4" bottom="4" left="4"/></padding>
+    <VBox spacing="4">
+        <Label text="Reportes y consultas" styleClass="titulo-seccion"/>
+        <Label text="Resumen de estudiantes, calificaciones y grupos." styleClass="texto-secundario"/>
+    </VBox>
+    <HBox spacing="12">
+        <VBox styleClass="tarjeta" HBox.hgrow="ALWAYS" spacing="7">
+            <Label text="ESTUDIANTES" styleClass="etiqueta-tarjeta"/>
+            <Label fx:id="lblTotal" text="0" styleClass="numero-tarjeta"/>
+        </VBox>
+        <VBox styleClass="tarjeta" HBox.hgrow="ALWAYS" spacing="7">
+            <Label text="PROMEDIO GENERAL" styleClass="etiqueta-tarjeta"/>
+            <Label fx:id="lblPromedio" text="0.00" styleClass="numero-tarjeta"/>
+        </VBox>
+    </HBox>
+    <VBox styleClass="panel" spacing="10">
+        <Label text="Resumen académico" styleClass="subtitulo-panel"/>
+        <Label fx:id="lblAprobados" text="Aprobados: 0"/>
+        <Label fx:id="lblReprobados" text="Menores de 70: 0"/>
+        <Label fx:id="lblMejor" text="Mejor calificación: Sin datos" wrapText="true"/>
+        <Label fx:id="lblGrupos" text="Grupos creados: 0"/>
+        <Button text="Actualizar reporte" onAction="#actualizarReporte" styleClass="boton-principal" maxWidth="210"/>
+    </VBox>
+    <VBox styleClass="panel" spacing="7">
+        <Label text="Recorridos del árbol de matrículas (ABB)" styleClass="subtitulo-panel"/>
+        <Label fx:id="lblPreorden" text="Preorden: Sin estudiantes" wrapText="true"/>
+        <Label fx:id="lblInorden" text="Inorden: Sin estudiantes" wrapText="true"/>
+        <Label fx:id="lblPostorden" text="Postorden: Sin estudiantes" wrapText="true"/>
+    </VBox>
+    <VBox styleClass="panel" spacing="6">
+        <Label text="Historial" styleClass="subtitulo-panel"/>
+        <Label fx:id="lblUltimaAccion" text="Último movimiento: Sin datos" wrapText="true"/>
+    </VBox>
+</VBox>

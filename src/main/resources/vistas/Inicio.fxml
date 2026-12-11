@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/23.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.mycompany.sistema_administracion_etudiantes.vistas.InicioController"
+      stylesheets="@Principal.css" spacing="16">
+    <padding><Insets top="4" right="4" bottom="4" left="4"/></padding>
+    <VBox spacing="4">
+        <Label text="Inicio" styleClass="titulo-seccion"/>
+        <Label text="Resumen de la información que tienes registrada." styleClass="texto-secundario"/>
+    </VBox>
+    <HBox spacing="12">
+        <VBox styleClass="tarjeta" HBox.hgrow="ALWAYS" spacing="7">
+            <Label text="ESTUDIANTES" styleClass="etiqueta-tarjeta"/>
+            <Label fx:id="lblTotal" text="0" styleClass="numero-tarjeta"/>
+        </VBox>
+        <VBox styleClass="tarjeta" HBox.hgrow="ALWAYS" spacing="7">
+            <Label text="PROMEDIO GENERAL" styleClass="etiqueta-tarjeta"/>
+            <Label fx:id="lblPromedio" text="0.00" styleClass="numero-tarjeta"/>
+        </VBox>
+        <VBox styleClass="tarjeta" HBox.hgrow="ALWAYS" spacing="7">
+            <Label text="GRUPOS" styleClass="etiqueta-tarjeta"/>
+            <Label fx:id="lblGrupos" text="0" styleClass="numero-tarjeta"/>
+        </VBox>
+    </HBox>
+    <VBox styleClass="panel" spacing="10">
+        <Label text="Funciones del sistema" styleClass="subtitulo-panel"/>
+        <Label text="• Registrar estudiantes con matrícula, nombre, apellido, carrera y calificación." wrapText="true"/>
+        <Label text="• Consultar, buscar, editar, eliminar y ordenar los registros." wrapText="true"/>
+        <Label text="• Crear grupos y relacionar estudiantes con un grafo." wrapText="true"/>
+        <Label text="• Consultar estadísticas y recorridos BFS y DFS." wrapText="true"/>
+        <Label text="• Los estudiantes y grupos se guardan en el equipo." wrapText="true"/>
+    </VBox>
+    <VBox styleClass="panel" spacing="6">
+        <Label text="Último movimiento" styleClass="subtitulo-panel"/>
+        <Label fx:id="lblUltimaAccion" text="Todavía no hay movimientos." wrapText="true"/>
+    </VBox>
+</VBox>

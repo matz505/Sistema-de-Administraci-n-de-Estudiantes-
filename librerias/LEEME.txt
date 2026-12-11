@@ -1,0 +1,10 @@
+DEPENDENCIAS DEL PROYECTO
+
+Las librerías JavaFX se configuran desde el archivo pom.xml en la raíz del proyecto.
+Maven descarga los archivos JAR automáticamente al sincronizar o compilar el proyecto con internet.
+
+Dependencias:
+- org.openjfx:javafx-controls:23.0.1
+- org.openjfx:javafx-fxml:23.0.1
+
+Las estructuras y algoritmos utilizados en esta aplicación están incluidos como clases Java dentro del proyecto. No se requiere agregar manualmente sourcecode.jar para ejecutar esta versión.

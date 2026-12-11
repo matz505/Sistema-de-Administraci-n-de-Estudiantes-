@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/23.0.1"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.mycompany.sistema_administracion_etudiantes.vistas.GruposController"
+      stylesheets="@Principal.css" spacing="11">
+    <padding><Insets top="4" right="4" bottom="4" left="4"/></padding>
+    <VBox spacing="4">
+        <Label text="Organización de grupos" styleClass="titulo-seccion"/>
+        <Label text="Crea grupos y asigna estudiantes para formar relaciones." styleClass="texto-secundario"/>
+    </VBox>
+    <VBox styleClass="panel" spacing="9">
+        <Label text="Crear grupo" styleClass="subtitulo-panel"/>
+        <HBox spacing="8">
+            <TextField fx:id="txtNombreGrupo" promptText="Nombre del grupo" HBox.hgrow="ALWAYS"/>
+            <Button text="Crear grupo" onAction="#crearGrupo" styleClass="boton-principal"/>
+        </HBox>
+        <Label text="Asignar estudiante" styleClass="subtitulo-panel"/>
+        <HBox spacing="8">
+            <ComboBox fx:id="cmbGrupos" promptText="Selecciona grupo" HBox.hgrow="ALWAYS" maxWidth="Infinity"/>
+            <ComboBox fx:id="cmbEstudiantes" promptText="Selecciona estudiante" HBox.hgrow="ALWAYS" maxWidth="Infinity"/>
+            <Button text="Asignar" onAction="#asignarEstudiante" styleClass="boton-secundario"/>
+        </HBox>
+        <Label fx:id="lblMensaje" text="Registra estudiantes antes de asignarlos." styleClass="mensaje" wrapText="true"/>
+    </VBox>
+    <VBox styleClass="panel" spacing="8" VBox.vgrow="ALWAYS">
+        <Label text="Estudiantes asignados" styleClass="subtitulo-panel"/>
+        <ListView fx:id="listaAsignaciones" prefHeight="115" VBox.vgrow="ALWAYS"/>
+        <Label text="Recorridos del grafo (estudiantes relacionados por grupo)" styleClass="subtitulo-panel" wrapText="true"/>
+        <HBox spacing="8">
+            <ComboBox fx:id="cmbInicioRecorrido" promptText="Estudiante de inicio" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+            <Button text="BFS" onAction="#recorrerBFS" styleClass="boton-secundario"/>
+            <Button text="DFS" onAction="#recorrerDFS" styleClass="boton-secundario"/>
+            <Button text="Componentes" onAction="#mostrarComponentes" styleClass="boton-secundario"/>
+        </HBox>
+        <Label fx:id="lblRecorrido" text="Usa BFS, DFS o Componentes para ver las relaciones." styleClass="mensaje" wrapText="true"/>
+    </VBox>
+</VBox>
